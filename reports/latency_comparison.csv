@@ -1,0 +1,5 @@
+model,ms_per_row
+Logistic Regression,0.0015
+Random Forest,0.057
+XGBoost,0.0184
+MLP,0.0019

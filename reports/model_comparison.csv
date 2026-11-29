@@ -1,0 +1,6 @@
+model,accuracy,precision_macro,recall_macro,f1_macro
+Logistic Regression (baseline),0.9836,0.9782,0.9805,0.9793
+Random Forest,0.9964,0.9951,0.995,0.995
+XGBoost,0.9952,0.9934,0.9933,0.9933
+Random Forest [TEST],0.9921,0.9895,0.9892,0.9892
+Random Forest + SMOTE,0.9958,0.9942,0.9942,0.9942
