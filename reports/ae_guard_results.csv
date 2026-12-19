@@ -1,0 +1,11 @@
+noise,system,referral_rate,silent_error_rate,missed_fault_rate,false_alarm_on_normal
+0.0,classifier only,0.0018,0.0067,0.0,0.0
+0.0,classifier + AE guard,0.0079,0.0067,0.0,0.0133
+0.5,classifier only,0.1582,0.1182,0.0622,0.116
+0.5,classifier + AE guard,0.2188,0.1127,0.0522,0.2373
+1.0,classifier only,0.2582,0.2333,0.12,0.2093
+1.0,classifier + AE guard,0.4109,0.2036,0.0656,0.48
+2.0,classifier only,0.3503,0.2994,0.1411,0.3053
+2.0,classifier + AE guard,0.5788,0.2327,0.0189,0.6613
+3.0,classifier only,0.3691,0.3388,0.1756,0.3333
+3.0,classifier + AE guard,0.6067,0.2497,0.0122,0.66

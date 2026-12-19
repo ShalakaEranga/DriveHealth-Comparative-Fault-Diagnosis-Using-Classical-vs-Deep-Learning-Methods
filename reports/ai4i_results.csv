@@ -1,0 +1,6 @@
+model,accuracy,precision_fault,recall_fault,f1_fault,pr_auc
+Logistic Regression (balanced),0.828,0.1492,0.8627,0.2543,0.3851
+Random Forest (no weighting),0.9813,0.8966,0.5098,0.65,0.7937
+Random Forest (class weights),0.9793,0.9545,0.4118,0.5753,0.7641
+Random Forest (SMOTE),0.9573,0.4085,0.5686,0.4754,0.6121
+XGBoost (scale_pos_weight),0.984,0.7647,0.7647,0.7647,0.8299
