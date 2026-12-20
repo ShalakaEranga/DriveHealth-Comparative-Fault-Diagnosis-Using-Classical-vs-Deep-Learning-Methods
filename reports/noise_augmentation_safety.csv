@@ -1,0 +1,5 @@
+noise,model,referral_rate,silent_error_rate,missed_fault_rate
+0.5,Random Forest,0.1572,0.1286,0.0562
+0.5,Random Forest (noise-augmented),0.1144,0.0715,0.0527
+1.0,Random Forest,0.2514,0.2376,0.1169
+1.0,Random Forest (noise-augmented),0.2276,0.1661,0.1289

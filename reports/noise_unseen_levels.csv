@@ -1,0 +1,3 @@
+noise,Logistic Regression,MLP,Random Forest,Random Forest (noise-augmented)
+0.75,0.743 ± 0.013,0.748 ± 0.010,0.654 ± 0.010,0.778 ± 0.013
+1.5,0.540 ± 0.010,0.546 ± 0.011,0.465 ± 0.012,0.562 ± 0.010
